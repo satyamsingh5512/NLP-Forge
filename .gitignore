@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+.coverage
+coverage.xml
+.pytest_cache/
+htmlcov/
+
+# Node
+node_modules/
+.next/
+out/
+
+# Env
+.env
+
+# Docker
+*.log
+
+# OS
+.DS_Store
