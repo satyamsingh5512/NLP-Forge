@@ -2,6 +2,12 @@
 
 > API-first NLP microservices platform — spaCy preprocessing, Redis caching, and Gemini-powered summarization behind clean REST endpoints.
 
+## Overview
+
+![NLPForge overview: the playground sends text to the API and shows entities, keywords and readability, then the metrics dashboard](docs/media/overview.gif)
+
+Recorded from a local run of the API and web app: the playground sends a paragraph to the live API, which returns named entities, keywords and readability scores, then the dashboard shows request and cache metrics.
+
 Built a FastAPI microservice exposing REST endpoints for NLP tasks — keyword extraction, NER, readability scoring, and LLM-powered abstractive summarization via the Gemini API. Designed a spaCy-based preprocessing pipeline (tokenization, lemmatization, entity recognition) with Redis caching, achieving <20ms p95 latency under sustained load. Achieved 94% test coverage using pytest with mocked LLM responses; structured codebase using OOP and clean architecture principles across all NLP modules.
 
 ---
